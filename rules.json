@@ -4,6 +4,14 @@
    "enabled": true,
    "members": [
     "心",
+    "锁暝",
+    "莉莉"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "心",
     "锁暝"
    ]
   },
@@ -36,6 +44,13 @@
    "members": [
     "锁暝",
     "散华"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "锁暝",
+    "安娜"
    ]
   },
   {
@@ -111,8 +126,104 @@
   {
    "enabled": true,
    "members": [
+    "爱弥斯",
+    "琳奈",
+    "莫宁"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "爱弥斯",
+    "安娜",
+    "露希尔"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "爱弥斯",
+    "达妮娅",
+    "千咲"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "爱弥斯",
+    "达妮娅",
+    "穗穗"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "爱弥斯",
+    "露帕",
+    "莫宁"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "爱弥斯",
+    "达妮娅",
+    "露帕"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
     "露西",
     "丽贝卡"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "绯雪",
+    "洛瑟菈",
+    "穗穗"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "绯雪",
+    "洛瑟菈",
+    "千咲"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "绯雪",
+    "琳奈",
+    "穗穗"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "绯雪",
+    "琳奈",
+    "千咲"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "绯雪",
+    "琳奈",
+    "莫宁"
+   ]
+  },
+  {
+   "enabled": true,
+   "members": [
+    "西格莉卡",
+    "仇远",
+    "莉莉"
    ]
   },
   {
@@ -132,81 +243,22 @@
   {
    "enabled": true,
    "members": [
-    "爱弥斯",
-    "琳奈",
-    "莫宁"
+    "嘉贝莉娜",
+    "仇远"
    ]
   },
   {
    "enabled": true,
    "members": [
-    "爱弥斯",
-    "露帕",
-    "莫宁"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "爱弥斯",
-    "达妮娅",
-    "千咲"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "爱弥斯",
-    "达妮娅",
+    "嘉贝莉娜",
     "露帕"
    ]
   },
   {
    "enabled": true,
    "members": [
-    "爱弥斯",
-    "达妮娅",
-    "穗穗"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "绯雪",
-    "洛瑟菈",
-    "穗穗"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "绯雪",
-    "洛瑟菈",
-    "千咲"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "绯雪",
-    "琳奈",
-    "穗穗"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "绯雪",
-    "琳奈",
-    "千咲"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "绯雪",
-    "琳奈",
-    "莫宁"
+    "嘉贝莉娜",
+    "洛瑟菈"
    ]
   },
   {
@@ -230,27 +282,6 @@
    "members": [
     "陆·赫斯",
     "散华"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "嘉贝莉娜",
-    "仇远"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "嘉贝莉娜",
-    "露帕"
-   ]
-  },
-  {
-   "enabled": true,
-   "members": [
-    "嘉贝莉娜",
-    "洛瑟菈"
    ]
   },
   {
@@ -480,14 +511,14 @@
    "enabled": true,
    "members": [
     "相里要",
-    "秧秧"
+    "吟霖"
    ]
   },
   {
    "enabled": true,
    "members": [
     "相里要",
-    "吟霖"
+    "秧秧"
    ]
   },
   {
@@ -526,5 +557,5 @@
    ]
   }
  ],
- "version": "ec7e01d803b83c27"
+ "version": "4926d63da618edb4"
 }

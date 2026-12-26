@@ -1,15 +1,15 @@
 {
- "at": "2026-10-28 13:20:24",
+ "at": "2026-12-26 14:39:50",
  "files": {
   "matrix.json": {
-   "sha1": "d3dcf256a56e193726246f1bbc6d0970bc336ecc",
-   "size": 11925
+   "sha1": "d8d65c6c6cbc84b7714c5cde809f3640653b0041",
+   "size": 11916
   },
   "rules.json": {
-   "sha1": "e3ec76fc7c64b711a0e8fc2879c87282bb52fcdd",
-   "size": 6172
+   "sha1": "677d931167fbd22b76d41caead41cc4893d6aec1",
+   "size": 6531
   }
  },
  "notes": "规则/配置更新",
- "version": "1c96c66699c6bc5c"
+ "version": "55f68ce715886512"
 }
